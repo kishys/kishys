@@ -14,7 +14,7 @@
 > im a 17 yr old app dev in toronto 🇨🇦<br>
 > i love building apps and products for ppl to use :)
 
-im currently building [dashflow](https://github.com/kishys/dashflow) -> connecting HubSpot and Stripe, get AI-powered deal 
+im currently building dashflow -> connecting HubSpot and Stripe, get AI-powered deal 
 <br>scoring, churn prediction, and revenue forecasting in minutes.
 
 <img src="./hd-stack.svg" width="620" alt="stack"/>
@@ -22,10 +22,6 @@ im currently building [dashflow](https://github.com/kishys/dashflow) -> connecti
 <samp>python &nbsp; java &nbsp; c &nbsp; typescript &nbsp; javascript &nbsp; react &nbsp; node &nbsp; tailwindcss &nbsp; </samp>
 
 <img src="./hd-projects.svg" width="620" alt="projects"/>
-
-**[dashflow](https://github.com/kishys/dashflow)** &nbsp;·&nbsp; <samp>react, next, tailwind</samp><br>
-connecting HubSpot and Stripe, get AI-powered deal scoring, <br>churn prediction,
-and revenue forecasting in only minutes.
 
 **[logicwear](https://github.com/kishys/logicwear)** &nbsp;·&nbsp; <samp>react, next, supabase</samp><br>
 ai-powered wardrobe application that generates personalized outfit<br>
